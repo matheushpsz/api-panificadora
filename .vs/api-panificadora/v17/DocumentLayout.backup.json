@@ -1,0 +1,320 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\api-panificadora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\data\\panicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\data\\panicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\dtos\\produtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\dtos\\produtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\dtos\\pedidoitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\dtos\\pedidoitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\dtos\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\dtos\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\entities\\pedidoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\entities\\pedidoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\services\\iclienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\services\\iclienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\services\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\services\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\migrations\\20251202212803_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\migrations\\20251202212803_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|c:\\api-panificadora\\api-panificadora\\entities\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6B4BA78-FA67-41D8-8A03-7D439E0FEE81}|api-panificadora\\api-panificadora.csproj|solutionrelative:api-panificadora\\entities\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProdutoController.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Controllers\\ProdutoController.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Controllers\\ProdutoController.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Controllers\\ProdutoController.cs*",
+              "RelativeToolTip": "api-panificadora\\Controllers\\ProdutoController.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:10:42.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProdutoDTO.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\DTOs\\ProdutoDTO.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\DTOs\\ProdutoDTO.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\DTOs\\ProdutoDTO.cs",
+              "RelativeToolTip": "api-panificadora\\DTOs\\ProdutoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:52:44.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Controllers\\ClienteController.cs*",
+              "RelativeToolTip": "api-panificadora\\Controllers\\ClienteController.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:50:12.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\appsettings.json",
+              "RelativeDocumentMoniker": "api-panificadora\\appsettings.json",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\appsettings.json",
+              "RelativeToolTip": "api-panificadora\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T14:44:04.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Program.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Program.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Program.cs",
+              "RelativeToolTip": "api-panificadora\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:43:59.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaniContext.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Data\\PaniContext.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Data\\PaniContext.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Data\\PaniContext.cs",
+              "RelativeToolTip": "api-panificadora\\Data\\PaniContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:47:51.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PedidoItemDTO.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\DTOs\\PedidoItemDTO.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\DTOs\\PedidoItemDTO.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\DTOs\\PedidoItemDTO.cs",
+              "RelativeToolTip": "api-panificadora\\DTOs\\PedidoItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:52:43.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PedidoDTO.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\DTOs\\PedidoDTO.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\DTOs\\PedidoDTO.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\DTOs\\PedidoDTO.cs",
+              "RelativeToolTip": "api-panificadora\\DTOs\\PedidoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:52:42.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClienteDTO.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\DTOs\\ClienteDTO.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\DTOs\\ClienteDTO.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\DTOs\\ClienteDTO.cs",
+              "RelativeToolTip": "api-panificadora\\DTOs\\ClienteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:52:41.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Controllers\\PedidoController.cs*",
+              "RelativeToolTip": "api-panificadora\\Controllers\\PedidoController.cs*",
+              "ViewState": "AgIAACoAAAAAAAAAAAAmwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:51:09.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PedidoItem.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Entities\\PedidoItem.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Entities\\PedidoItem.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Entities\\PedidoItem.cs",
+              "RelativeToolTip": "api-panificadora\\Entities\\PedidoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:50:48.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Entities\\Produto.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Entities\\Produto.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Entities\\Produto.cs",
+              "RelativeToolTip": "api-panificadora\\Entities\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:49:27.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IClienteService.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Services\\IClienteService.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Services\\IClienteService.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Services\\IClienteService.cs",
+              "RelativeToolTip": "api-panificadora\\Services\\IClienteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T21:45:35.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IPedidoService.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Services\\IPedidoService.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Services\\IPedidoService.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Services\\IPedidoService.cs",
+              "RelativeToolTip": "api-panificadora\\Services\\IPedidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T21:48:24.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "api-panificadora\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:15:52.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Entities\\Cliente.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Entities\\Cliente.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Entities\\Cliente.cs",
+              "RelativeToolTip": "api-panificadora\\Entities\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:49:00.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251202212803_Inicial.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Migrations\\20251202212803_Inicial.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Migrations\\20251202212803_Inicial.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Migrations\\20251202212803_Inicial.cs",
+              "RelativeToolTip": "api-panificadora\\Migrations\\20251202212803_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T21:28:03.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\api-panificadora\\api-panificadora\\Entities\\Pedido.cs",
+              "RelativeDocumentMoniker": "api-panificadora\\Entities\\Pedido.cs",
+              "ToolTip": "C:\\api-panificadora\\api-panificadora\\Entities\\Pedido.cs",
+              "RelativeToolTip": "api-panificadora\\Entities\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:49:51.419Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
