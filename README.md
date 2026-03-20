@@ -51,3 +51,29 @@ A conexão com o banco de dados está definida em `appsettings.json`:
 - **ASP.NET Core**: Framework web para APIs REST
 
 ---
+# Fluxo da Arquitetura — api-panificadora
+
+```
+Requisição HTTP (JSON)
+        ↓
+[Controller]
+- Recebe os dados via DTO
+- Chama a Service pela Interface
+- Retorna a resposta (também via DTO)
+        ↓
+[Service]
+- Converte DTO → Model
+- Aplica as regras de negócio
+- Usa o PaniContext para salvar/buscar
+- Converte Model → DTO para retornar
+        ↓
+[PaniContext (EF Core)]
+- Persiste a entidade no banco
+        ↓
+[Banco de Dados]
+```
+
+O **Controller** chama a **Service** por meio das **Interfaces** e usa as **DTOs** para criar os objetos, evitando usar as Models diretamente.
+
+Na **Service** acontece a conversão da DTO para Model e o armazenamento no banco utilizando o **PaniContext**.
+
